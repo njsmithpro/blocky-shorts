@@ -1,0 +1,5785 @@
+{
+ "title": "Never Let Him Stop Snoring",
+ "names": [],
+ "cast": {
+  "kid": {
+   "size": 0.8,
+   "head": 1.12,
+   "skin": "#e8b48c",
+   "shirt": "#e8582a",
+   "sleeve": 0.85,
+   "pants": "#2b3a67",
+   "shoes": "#f2f0ee",
+   "hair": "messy",
+   "hair_color": "#4a2a18",
+   "wears": [
+    "backpack"
+   ]
+  },
+  "girl": {
+   "size": 0.76,
+   "head": 1.12,
+   "skin": "#8a5a3a",
+   "shirt": "#f2c230",
+   "pants": "#5a3a7a",
+   "shoes": "#ffffff",
+   "hair": "ponytail",
+   "hair_color": "#1c1416",
+   "wears": [
+    "backpack"
+   ]
+  },
+  "boy": {
+   "size": 0.72,
+   "head": 1.12,
+   "skin": "#f3cfae",
+   "shirt": "#3a8ad8",
+   "pattern": "stripes",
+   "pants": "#3a3a44",
+   "hair": "spiky",
+   "hair_color": "#d8a040",
+   "wears": [
+    "backpack"
+   ]
+  },
+  "mum": {
+   "skin": "#b98562",
+   "shirt": "#3aa6a0",
+   "pants": "#4a3a50",
+   "hair": "long",
+   "hair_color": "#2a1a18"
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "shirt": "#f4f2ee",
+   "pants": "#6a5a4a",
+   "hair": "beanie",
+   "hair_color": "#f4f2ee"
+  },
+  "mayor": {
+   "skin": "#f0c8a8",
+   "shirt": "#5a2438",
+   "sleeve": 0.9,
+   "pants": "#2b2726",
+   "hair": "puff",
+   "hair_color": "#ece8e0",
+   "wears": [
+    "hat",
+    "chain",
+    "moustache"
+   ]
+  },
+  "giant": {
+   "size": 7,
+   "skin": "#c99872",
+   "shirt": "#3f7a42",
+   "pattern": "plaid",
+   "sleeve": 0.6,
+   "pants": "#6a5240",
+   "shoes": "#c99872",
+   "hair": "messy",
+   "hair_color": "#4c6a30"
+  }
+ },
+ "shots": [
+  {
+   "id": "town",
+   "says": "In this town",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "day",
+   "actors": [
+    {
+     "who": "giant",
+     "at": [
+      0,
+      -7
+     ],
+     "pose": "lie",
+     "face": "sleep",
+     "breathe": 0.05
+    },
+    {
+     "who": "mum",
+     "at": [
+      -7.4,
+      -4
+     ],
+     "turn": 90,
+     "face": "happy"
+    },
+    {
+     "who": "baker",
+     "at": [
+      -7.4,
+      2
+     ],
+     "turn": 90,
+     "face": "smile"
+    },
+    {
+     "who": "kid",
+     "at": [
+      -5,
+      -13
+     ],
+     "turn": 50,
+     "face": "happy",
+     "pose": "wave"
+    }
+   ],
+   "props": [
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.8
+     ],
+     "pos": [
+      -0.5,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      -0.9199999999999999,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      -1.3399999999999999,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      -1.76,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      -2.1799999999999997,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.8
+     ],
+     "pos": [
+      0.5,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      0.9199999999999999,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      1.3399999999999999,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      1.76,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      2.1799999999999997,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      9.8,
+      0.05,
+      0.05
+     ],
+     "pos": [
+      0,
+      -7.5,
+      3.35
+     ],
+     "color": "#f4f0e0"
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.1,
+      3.5
+     ],
+     "pos": [
+      -4.9,
+      -7.5,
+      1.75
+     ],
+     "color": "#6a4a32",
+     "texture": "wood"
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.1,
+      3.5
+     ],
+     "pos": [
+      4.9,
+      -7.5,
+      1.75
+     ],
+     "color": "#6a4a32",
+     "texture": "wood"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.75,
+      0.05,
+      0.9
+     ],
+     "pos": [
+      -3.9,
+      -7.52,
+      2.88
+     ],
+     "color": "#e8582a",
+     "rot": [
+      0,
+      2,
+      0
+     ],
+     "bevel": 0.02
+    },
+    {
+     "kind": "box",
+     "size": [
+      1.1,
+      0.05,
+      1.1
+     ],
+     "pos": [
+      -2.34,
+      -7.52,
+      2.7800000000000002
+     ],
+     "color": "#f4f2ee",
+     "rot": [
+      0,
+      -2,
+      0
+     ],
+     "bevel": 0.02
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.7,
+      0.05,
+      0.8
+     ],
+     "pos": [
+      -0.7799999999999998,
+      -7.52,
+      2.93
+     ],
+     "color": "#3aa6a0",
+     "rot": [
+      0,
+      2,
+      0
+     ],
+     "bevel": 0.02
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.75,
+      0.05,
+      1.05
+     ],
+     "pos": [
+      0.7799999999999998,
+      -7.52,
+      2.805
+     ],
+     "color": "#f2c230",
+     "rot": [
+      0,
+      -2,
+      0
+     ],
+     "bevel": 0.02
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.95,
+      0.05,
+      0.8
+     ],
+     "pos": [
+      2.3400000000000003,
+      -7.52,
+      2.93
+     ],
+     "color": "#f4f2ee",
+     "rot": [
+      0,
+      2,
+      0
+     ],
+     "bevel": 0.02
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.7,
+      0.05,
+      1.0
+     ],
+     "pos": [
+      3.900000000000001,
+      -7.52,
+      2.83
+     ],
+     "color": "#c04a6a",
+     "rot": [
+      0,
+      -2,
+      0
+     ],
+     "bevel": 0.02
+    }
+   ],
+   "camera": {
+    "from": [
+     -2,
+     -37,
+     24
+    ],
+    "look": [
+     0,
+     -2,
+     0
+    ],
+    "to": [
+     -1.2,
+     -28,
+     17.5
+    ],
+    "look_to": [
+     0,
+     -1.5,
+     0.5
+    ],
+    "fov": 50
+   }
+  },
+  {
+   "id": "snore",
+   "says": "His snoring",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "day",
+   "actors": [
+    {
+     "who": "giant",
+     "at": [
+      0,
+      -7
+     ],
+     "pose": "lie",
+     "face": "sleep",
+     "breathe": 0.05
+    },
+    {
+     "who": "mum",
+     "at": [
+      -4.5,
+      6.2
+     ],
+     "turn": 60,
+     "face": "happy",
+     "pose": "carry"
+    }
+   ],
+   "props": [
+    {
+     "kind": "box",
+     "size": [
+      0.62,
+      0.34,
+      0.3
+     ],
+     "pos": [
+      -3.95,
+      5.88,
+      1.2
+     ],
+     "color": "#f7d6e4",
+     "bevel": 0.1,
+     "rot": [
+      0,
+      0,
+      -30
+     ]
+    },
+    {
+     "kind": "sphere",
+     "size": [
+      0.17
+     ],
+     "pos": [
+      -4.2,
+      5.75,
+      1.3
+     ],
+     "color": "#e8b48c"
+    }
+   ],
+   "camera": {
+    "from": [
+     5.4,
+     -1.2,
+     7.2
+    ],
+    "look": [
+     -1.6,
+     5,
+     1.6
+    ],
+    "to": [
+     4.2,
+     0.4,
+     6.2
+    ],
+    "look_to": [
+     -2.2,
+     5.4,
+     1.6
+    ],
+    "fov": 50
+   }
+  },
+  {
+   "id": "baby",
+   "says": "babies to sleep",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "day",
+   "actors": [
+    {
+     "who": "giant",
+     "at": [
+      0,
+      -7
+     ],
+     "pose": "lie",
+     "face": "sleep",
+     "breathe": 0.05
+    },
+    {
+     "who": "mum",
+     "at": [
+      -4.5,
+      6.2
+     ],
+     "turn": 60,
+     "face": "happy",
+     "look": [
+      0,
+      18
+     ],
+     "pose": "carry"
+    }
+   ],
+   "props": [
+    {
+     "kind": "box",
+     "size": [
+      0.62,
+      0.34,
+      0.3
+     ],
+     "pos": [
+      -3.95,
+      5.88,
+      1.2
+     ],
+     "color": "#f7d6e4",
+     "bevel": 0.1,
+     "rot": [
+      0,
+      0,
+      -30
+     ]
+    },
+    {
+     "kind": "sphere",
+     "size": [
+      0.17
+     ],
+     "pos": [
+      -4.2,
+      5.75,
+      1.3
+     ],
+     "color": "#e8b48c"
+    }
+   ],
+   "camera": {
+    "from": [
+     -2.7,
+     3.9,
+     2.7
+    ],
+    "look": [
+     -4.35,
+     6.05,
+     1.4
+    ],
+    "to": [
+     -2.95,
+     4.2,
+     2.5
+    ],
+    "look_to": [
+     -4.35,
+     6.05,
+     1.4
+    ],
+    "fov": 50
+   },
+   "sounds": [
+    {
+     "name": "snore",
+     "gain": -15
+    }
+   ]
+  },
+  {
+   "id": "toes",
+   "says": "We even hang",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "day",
+   "actors": [
+    {
+     "who": "giant",
+     "at": [
+      0,
+      -7
+     ],
+     "pose": "lie",
+     "face": "sleep",
+     "breathe": 0.05
+    },
+    {
+     "who": "mum",
+     "at": [
+      -1.6,
+      -9.6
+     ],
+     "turn": 160,
+     "face": "happy",
+     "poses": [
+      {
+       "pose": "stand"
+      },
+      {
+       "pose": "hands_up",
+       "on": "washing"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.8
+     ],
+     "pos": [
+      -0.5,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      -0.9199999999999999,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      -1.3399999999999999,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      -1.76,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      -2.1799999999999997,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.8
+     ],
+     "pos": [
+      0.5,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      0.9199999999999999,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      1.3399999999999999,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      1.76,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      2.1799999999999997,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      9.8,
+      0.05,
+      0.05
+     ],
+     "pos": [
+      0,
+      -7.5,
+      3.35
+     ],
+     "color": "#f4f0e0"
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.1,
+      3.5
+     ],
+     "pos": [
+      -4.9,
+      -7.5,
+      1.75
+     ],
+     "color": "#6a4a32",
+     "texture": "wood"
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.1,
+      3.5
+     ],
+     "pos": [
+      4.9,
+      -7.5,
+      1.75
+     ],
+     "color": "#6a4a32",
+     "texture": "wood"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.75,
+      0.05,
+      0.9
+     ],
+     "pos": [
+      -3.9,
+      -7.52,
+      2.88
+     ],
+     "color": "#e8582a",
+     "rot": [
+      0,
+      2,
+      0
+     ],
+     "bevel": 0.02
+    },
+    {
+     "kind": "box",
+     "size": [
+      1.1,
+      0.05,
+      1.1
+     ],
+     "pos": [
+      -2.34,
+      -7.52,
+      2.7800000000000002
+     ],
+     "color": "#f4f2ee",
+     "rot": [
+      0,
+      -2,
+      0
+     ],
+     "bevel": 0.02
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.7,
+      0.05,
+      0.8
+     ],
+     "pos": [
+      -0.7799999999999998,
+      -7.52,
+      2.93
+     ],
+     "color": "#3aa6a0",
+     "rot": [
+      0,
+      2,
+      0
+     ],
+     "bevel": 0.02
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.75,
+      0.05,
+      1.05
+     ],
+     "pos": [
+      0.7799999999999998,
+      -7.52,
+      2.805
+     ],
+     "color": "#f2c230",
+     "rot": [
+      0,
+      -2,
+      0
+     ],
+     "bevel": 0.02
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.95,
+      0.05,
+      0.8
+     ],
+     "pos": [
+      2.3400000000000003,
+      -7.52,
+      2.93
+     ],
+     "color": "#f4f2ee",
+     "rot": [
+      0,
+      2,
+      0
+     ],
+     "bevel": 0.02
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.7,
+      0.05,
+      1.0
+     ],
+     "pos": [
+      3.900000000000001,
+      -7.52,
+      2.83
+     ],
+     "color": "#c04a6a",
+     "rot": [
+      0,
+      -2,
+      0
+     ],
+     "bevel": 0.02
+    }
+   ],
+   "camera": {
+    "from": [
+     -1.6,
+     -18.5,
+     1.7
+    ],
+    "look": [
+     -0.2,
+     -7,
+     2.3
+    ],
+    "to": [
+     -1.2,
+     -15.5,
+     1.5
+    ],
+    "look_to": [
+     -0.2,
+     -7,
+     2.3
+    ],
+    "fov": 50
+   }
+  },
+  {
+   "id": "rule",
+   "says": "And there's only",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "day",
+   "actors": [
+    {
+     "who": "mayor",
+     "at": [
+      -1.2,
+      -12
+     ],
+     "turn": 8,
+     "face": "angry",
+     "poses": [
+      {
+       "pose": "stand"
+      },
+      {
+       "pose": "point_up",
+       "on": "one rule"
+      }
+     ]
+    },
+    {
+     "who": "giant",
+     "at": [
+      0,
+      -7
+     ],
+     "pose": "lie",
+     "face": "sleep",
+     "breathe": 0.05
+    }
+   ],
+   "props": [
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.8
+     ],
+     "pos": [
+      -0.5,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      -0.9199999999999999,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      -1.3399999999999999,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      -1.76,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      -2.1799999999999997,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.8
+     ],
+     "pos": [
+      0.5,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      0.9199999999999999,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      1.3399999999999999,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      1.76,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      2.1799999999999997,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      9.8,
+      0.05,
+      0.05
+     ],
+     "pos": [
+      0,
+      -7.5,
+      3.35
+     ],
+     "color": "#f4f0e0"
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.1,
+      3.5
+     ],
+     "pos": [
+      -4.9,
+      -7.5,
+      1.75
+     ],
+     "color": "#6a4a32",
+     "texture": "wood"
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.1,
+      3.5
+     ],
+     "pos": [
+      4.9,
+      -7.5,
+      1.75
+     ],
+     "color": "#6a4a32",
+     "texture": "wood"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.75,
+      0.05,
+      0.9
+     ],
+     "pos": [
+      -3.9,
+      -7.52,
+      2.88
+     ],
+     "color": "#e8582a",
+     "rot": [
+      0,
+      2,
+      0
+     ],
+     "bevel": 0.02
+    },
+    {
+     "kind": "box",
+     "size": [
+      1.1,
+      0.05,
+      1.1
+     ],
+     "pos": [
+      -2.34,
+      -7.52,
+      2.7800000000000002
+     ],
+     "color": "#f4f2ee",
+     "rot": [
+      0,
+      -2,
+      0
+     ],
+     "bevel": 0.02
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.7,
+      0.05,
+      0.8
+     ],
+     "pos": [
+      -0.7799999999999998,
+      -7.52,
+      2.93
+     ],
+     "color": "#3aa6a0",
+     "rot": [
+      0,
+      2,
+      0
+     ],
+     "bevel": 0.02
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.75,
+      0.05,
+      1.05
+     ],
+     "pos": [
+      0.7799999999999998,
+      -7.52,
+      2.805
+     ],
+     "color": "#f2c230",
+     "rot": [
+      0,
+      -2,
+      0
+     ],
+     "bevel": 0.02
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.95,
+      0.05,
+      0.8
+     ],
+     "pos": [
+      2.3400000000000003,
+      -7.52,
+      2.93
+     ],
+     "color": "#f4f2ee",
+     "rot": [
+      0,
+      2,
+      0
+     ],
+     "bevel": 0.02
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.7,
+      0.05,
+      1.0
+     ],
+     "pos": [
+      3.900000000000001,
+      -7.52,
+      2.83
+     ],
+     "color": "#c04a6a",
+     "rot": [
+      0,
+      -2,
+      0
+     ],
+     "bevel": 0.02
+    }
+   ],
+   "camera": {
+    "on": "mayor",
+    "shot": "medium",
+    "side": 10,
+    "move": "still",
+    "fov": 52,
+    "height": -0.15
+   }
+  },
+  {
+   "id": "never",
+   "caption_y": 0.77,
+   "says": "Never let him",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "day",
+   "actors": [
+    {
+     "who": "kid",
+     "at": [
+      -6.2,
+      0.2
+     ],
+     "turn": 15,
+     "face": "worried",
+     "poses": [
+      {
+       "pose": "stand"
+      },
+      {
+       "pose": "shrug",
+       "on": "stop"
+      }
+     ]
+    },
+    {
+     "who": "giant",
+     "at": [
+      0,
+      -7
+     ],
+     "pose": "lie",
+     "face": "sleep",
+     "breathe": 0.05
+    }
+   ],
+   "camera": {
+    "from": [
+     -7.6,
+     -3.4,
+     1.9
+    ],
+    "look": [
+     -4.7,
+     3.2,
+     1.75
+    ],
+    "to": [
+     -7.2,
+     -2.6,
+     1.8
+    ],
+    "look_to": [
+     -4.7,
+     3.2,
+     1.75
+    ],
+    "fov": 50
+   }
+  },
+  {
+   "id": "mayor",
+   "says": "The mayor says",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "sunset",
+   "actors": [
+    {
+     "who": "mayor",
+     "at": [
+      -5.6,
+      -14
+     ],
+     "turn": 30,
+     "face": "suspicious",
+     "talks": "if he ever",
+     "poses": [
+      {
+       "pose": "hips"
+      },
+      {
+       "pose": "point",
+       "on": "quiet"
+      }
+     ]
+    },
+    {
+     "who": "kid",
+     "at": [
+      -4.2,
+      -14.1
+     ],
+     "turn": 310,
+     "face": "worried"
+    },
+    {
+     "who": "baker",
+     "at": [
+      -7.2,
+      -13.2
+     ],
+     "turn": 60,
+     "face": "worried"
+    },
+    {
+     "who": "giant",
+     "at": [
+      0,
+      -7
+     ],
+     "pose": "lie",
+     "face": "sleep",
+     "breathe": 0.05
+    }
+   ],
+   "props": [
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.8
+     ],
+     "pos": [
+      -0.5,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      -0.9199999999999999,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      -1.3399999999999999,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      -1.76,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      -2.1799999999999997,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.8
+     ],
+     "pos": [
+      0.5,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      0.9199999999999999,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      1.3399999999999999,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      1.76,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.38,
+      0.6,
+      0.55
+     ],
+     "pos": [
+      2.1799999999999997,
+      -6.85,
+      2.75
+     ],
+     "color": "#c99872",
+     "bevel": 0.12
+    }
+   ],
+   "camera": {
+    "from": [
+     -3.8,
+     -20,
+     1.9
+    ],
+    "look": [
+     -5.1,
+     -14,
+     1.35
+    ],
+    "to": [
+     -4,
+     -18.9,
+     1.75
+    ],
+    "look_to": [
+     -5.1,
+     -14,
+     1.35
+    ],
+    "fov": 52
+   }
+  },
+  {
+   "id": "peek",
+   "says": "he's about",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "day",
+   "actors": [
+    {
+     "who": "giant",
+     "at": [
+      0,
+      -7
+     ],
+     "pose": "lie",
+     "face": "sleep",
+     "breathe": 0.05,
+     "faces": [
+      {
+       "face": "sleep"
+      },
+      {
+       "face": "smug",
+       "on": "wake up"
+      }
+     ],
+     "blink": false
+    }
+   ],
+   "camera": {
+    "from": [
+     -3.4,
+     -0.2,
+     7.2
+    ],
+    "look": [
+     0,
+     5,
+     2.2
+    ],
+    "to": [
+     -2.6,
+     0.8,
+     6.1
+    ],
+    "look_to": [
+     0,
+     5,
+     2.2
+    ],
+    "fov": 50
+   }
+  },
+  {
+   "id": "watch",
+   "says": "So every night",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "night",
+   "actors": [
+    {
+     "who": "giant",
+     "at": [
+      0,
+      -7
+     ],
+     "pose": "lie",
+     "face": "sleep",
+     "breathe": 0.05
+    },
+    {
+     "who": "baker",
+     "at": [
+      -2.6,
+      4.55,
+      0.56
+     ],
+     "pose": "sit",
+     "turn": 315,
+     "faces": [
+      {
+       "face": "neutral"
+      },
+      {
+       "face": "sleep",
+       "on": "by his"
+      },
+      {
+       "face": "shock",
+       "on": "listens"
+      }
+     ],
+     "look": [
+      30,
+      0
+     ],
+     "blink": false
+    }
+   ],
+   "props": [
+    {
+     "kind": "box",
+     "size": [
+      0.7,
+      0.7,
+      0.55
+     ],
+     "pos": [
+      -2.6,
+      4.6,
+      0.28
+     ],
+     "color": "#8a5a36",
+     "texture": "wood",
+     "bevel": 0.03
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.22,
+      0.22,
+      0.3
+     ],
+     "pos": [
+      -2.75,
+      3.7,
+      0.17
+     ],
+     "color": "#ffc56a",
+     "glow": 2,
+     "bevel": 0.03
+    },
+    {
+     "kind": "light",
+     "pos": [
+      -3.6,
+      3.6,
+      1.3
+     ],
+     "color": "#ffb35a",
+     "power": 16,
+     "reach": 6
+    }
+   ],
+   "camera": {
+    "from": [
+     -6.3,
+     3.1,
+     2.7
+    ],
+    "look": [
+     -2.2,
+     4.7,
+     1.7
+    ],
+    "to": [
+     -5.2,
+     3.5,
+     2.3
+    ],
+    "look_to": [
+     -2.2,
+     4.7,
+     1.7
+    ],
+    "fov": 58
+   }
+  },
+  {
+   "id": "turn",
+   "says": "Last night it",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "night",
+   "actors": [
+    {
+     "who": "kid",
+     "at": [
+      -4.8,
+      -3
+     ],
+     "turn": 20,
+     "face": "worried",
+     "poses": [
+      {
+       "pose": "stand"
+      },
+      {
+       "pose": "hands_up",
+       "on": "my turn"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "light",
+     "pos": [
+      -3.8,
+      -5.5,
+      2.4
+     ],
+     "color": "#ffcf98",
+     "power": 50,
+     "reach": 7
+    }
+   ],
+   "camera": {
+    "on": "kid",
+    "shot": "full",
+    "side": -16,
+    "move": "push",
+    "fov": 50
+   }
+  },
+  {
+   "id": "job",
+   "says": "I had one",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "night",
+   "actors": [
+    {
+     "who": "kid",
+     "at": [
+      -2.6,
+      4.55,
+      0.56
+     ],
+     "pose": "sit",
+     "turn": 300,
+     "face": "angry",
+     "look": [
+      0,
+      0
+     ]
+    },
+    {
+     "who": "giant",
+     "at": [
+      0,
+      -7
+     ],
+     "pose": "lie",
+     "face": "sleep",
+     "breathe": 0.05
+    }
+   ],
+   "props": [
+    {
+     "kind": "box",
+     "size": [
+      0.7,
+      0.7,
+      0.55
+     ],
+     "pos": [
+      -2.6,
+      4.6,
+      0.28
+     ],
+     "color": "#8a5a36",
+     "texture": "wood",
+     "bevel": 0.03
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.22,
+      0.22,
+      0.3
+     ],
+     "pos": [
+      -2.75,
+      3.7,
+      0.17
+     ],
+     "color": "#ffc56a",
+     "glow": 2,
+     "bevel": 0.03
+    },
+    {
+     "kind": "light",
+     "pos": [
+      -3.6,
+      3.6,
+      1.3
+     ],
+     "color": "#ffb35a",
+     "power": 16,
+     "reach": 6
+    }
+   ],
+   "camera": {
+    "from": [
+     -5.9,
+     3.6,
+     2.0
+    ],
+    "look": [
+     -2.4,
+     4.6,
+     1.5
+    ],
+    "to": [
+     -5.2,
+     3.7,
+     1.9
+    ],
+    "look_to": [
+     -2.4,
+     4.6,
+     1.5
+    ],
+    "fov": 50
+   }
+  },
+  {
+   "id": "asleep",
+   "says": "And I fell",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "night",
+   "actors": [
+    {
+     "who": "kid",
+     "at": [
+      -2.6,
+      4.55,
+      0.56
+     ],
+     "pose": "sit",
+     "turn": 300,
+     "faces": [
+      {
+       "face": "worried"
+      },
+      {
+       "face": "sleep",
+       "on": "fell"
+      }
+     ],
+     "look": [
+      0,
+      14
+     ]
+    },
+    {
+     "who": "giant",
+     "at": [
+      0,
+      -7
+     ],
+     "pose": "lie",
+     "face": "sleep",
+     "breathe": 0.05
+    }
+   ],
+   "props": [
+    {
+     "kind": "box",
+     "size": [
+      0.7,
+      0.7,
+      0.55
+     ],
+     "pos": [
+      -2.6,
+      4.6,
+      0.28
+     ],
+     "color": "#8a5a36",
+     "texture": "wood",
+     "bevel": 0.03
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.22,
+      0.22,
+      0.3
+     ],
+     "pos": [
+      -2.75,
+      3.7,
+      0.17
+     ],
+     "color": "#ffc56a",
+     "glow": 2,
+     "bevel": 0.03
+    },
+    {
+     "kind": "light",
+     "pos": [
+      -3.6,
+      3.6,
+      1.3
+     ],
+     "color": "#ffb35a",
+     "power": 16,
+     "reach": 6
+    }
+   ],
+   "camera": {
+    "from": [
+     -5.0,
+     3.5,
+     1.8
+    ],
+    "look": [
+     -2.5,
+     4.6,
+     1.5
+    ],
+    "to": [
+     -4.6,
+     3.6,
+     1.7
+    ],
+    "look_to": [
+     -2.5,
+     4.6,
+     1.5
+    ],
+    "fov": 50
+   }
+  },
+  {
+   "id": "woke",
+   "says": "I woke up",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "night",
+   "actors": [
+    {
+     "who": "kid",
+     "at": [
+      -2.6,
+      4.55,
+      0.56
+     ],
+     "pose": "sit",
+     "turn": 300,
+     "faces": [
+      {
+       "face": "sleep"
+      },
+      {
+       "face": "shock",
+       "on": "woke"
+      }
+     ],
+     "blink": false
+    }
+   ],
+   "props": [
+    {
+     "kind": "box",
+     "size": [
+      0.7,
+      0.7,
+      0.55
+     ],
+     "pos": [
+      -2.6,
+      4.6,
+      0.28
+     ],
+     "color": "#8a5a36",
+     "texture": "wood",
+     "bevel": 0.03
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.22,
+      0.22,
+      0.3
+     ],
+     "pos": [
+      -2.75,
+      3.7,
+      0.17
+     ],
+     "color": "#ffc56a",
+     "glow": 2,
+     "bevel": 0.03
+    },
+    {
+     "kind": "light",
+     "pos": [
+      -3.6,
+      3.6,
+      1.3
+     ],
+     "color": "#ffb35a",
+     "power": 16,
+     "reach": 6
+    },
+    {
+     "kind": "box",
+     "size": [
+      5,
+      5,
+      0.08
+     ],
+     "pos": [
+      0,
+      0.6,
+      0.05
+     ],
+     "color": "#7d6248",
+     "texture": "sand",
+     "tile": 2,
+     "bevel": 0.03
+    },
+    {
+     "kind": "box",
+     "size": [
+      2.4,
+      5.2,
+      0.08
+     ],
+     "pos": [
+      -1.3,
+      -4.5,
+      0.05
+     ],
+     "color": "#7d6248",
+     "texture": "sand",
+     "tile": 2,
+     "bevel": 0.03
+    },
+    {
+     "kind": "box",
+     "size": [
+      2.4,
+      5.2,
+      0.08
+     ],
+     "pos": [
+      1.3,
+      -4.5,
+      0.05
+     ],
+     "color": "#7d6248",
+     "texture": "sand",
+     "tile": 2,
+     "bevel": 0.03
+    },
+    {
+     "kind": "box",
+     "size": [
+      2.4,
+      5,
+      0.08
+     ],
+     "pos": [
+      -3.8,
+      0.5,
+      0.05
+     ],
+     "color": "#7d6248",
+     "texture": "sand",
+     "tile": 2,
+     "bevel": 0.03
+    },
+    {
+     "kind": "box",
+     "size": [
+      2.4,
+      5,
+      0.08
+     ],
+     "pos": [
+      3.8,
+      0.5,
+      0.05
+     ],
+     "color": "#7d6248",
+     "texture": "sand",
+     "tile": 2,
+     "bevel": 0.03
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      1.6,
+      0.08
+     ],
+     "pos": [
+      0,
+      4.7,
+      0.05
+     ],
+     "color": "#7d6248"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.95,
+      1,
+      0.06
+     ],
+     "pos": [
+      -2.6,
+      -8.2,
+      0.12
+     ],
+     "color": "#f4f2ee",
+     "rot": [
+      0,
+      0,
+      25
+     ]
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.95,
+      1,
+      0.06
+     ],
+     "pos": [
+      -0.2,
+      -8.8,
+      0.12
+     ],
+     "color": "#e8582a",
+     "rot": [
+      0,
+      0,
+      -30
+     ]
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.95,
+      1,
+      0.06
+     ],
+     "pos": [
+      2,
+      -8,
+      0.12
+     ],
+     "color": "#f2c230",
+     "rot": [
+      0,
+      0,
+      50
+     ]
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.1,
+      1.7
+     ],
+     "pos": [
+      -5.6,
+      -8.6,
+      0.12
+     ],
+     "color": "#6a4a32",
+     "rot": [
+      0,
+      86,
+      20
+     ]
+    }
+   ],
+   "camera": {
+    "from": [
+     -4.9,
+     2.6,
+     1.9
+    ],
+    "look": [
+     -2.5,
+     4.6,
+     1.5
+    ],
+    "to": [
+     -6.2,
+     1.4,
+     2.3
+    ],
+    "look_to": [
+     -2.5,
+     4.6,
+     1.5
+    ],
+    "fov": 50
+   }
+  },
+  {
+   "id": "silent",
+   "says": "and the whole",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "night",
+   "actors": [
+    {
+     "who": "kid",
+     "at": [
+      -0.6,
+      -12.4
+     ],
+     "turn": 180,
+     "face": "scared",
+     "blink": false
+    }
+   ],
+   "camera": {
+    "on": "kid",
+    "shot": "medium",
+    "side": -20,
+    "move": "push",
+    "fov": 50
+   },
+   "props": [
+    {
+     "kind": "light",
+     "pos": [
+      -1.6,
+      -10.2,
+      2.6
+     ],
+     "color": "#b8c8ff",
+     "power": 45,
+     "reach": 7
+    }
+   ]
+  },
+  {
+   "id": "gone",
+   "says": "The giant was",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "night",
+   "actors": [
+    {
+     "who": "kid",
+     "at": [
+      -0.6,
+      -12.4
+     ],
+     "turn": 180,
+     "face": "shock",
+     "poses": [
+      {
+       "pose": "stand"
+      },
+      {
+       "pose": "scared",
+       "on": "gone"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "from": [
+     -0.4,
+     -17.5,
+     2.6
+    ],
+    "look": [
+     0,
+     -6,
+     0.8
+    ],
+    "to": [
+     0,
+     -25,
+     14
+    ],
+    "look_to": [
+     0,
+     -3,
+     0
+    ],
+    "fov": 50
+   },
+   "props": [
+    {
+     "kind": "box",
+     "size": [
+      5,
+      5,
+      0.08
+     ],
+     "pos": [
+      0,
+      0.6,
+      0.05
+     ],
+     "color": "#7d6248",
+     "texture": "sand",
+     "tile": 2,
+     "bevel": 0.03
+    },
+    {
+     "kind": "box",
+     "size": [
+      2.4,
+      5.2,
+      0.08
+     ],
+     "pos": [
+      -1.3,
+      -4.5,
+      0.05
+     ],
+     "color": "#7d6248",
+     "texture": "sand",
+     "tile": 2,
+     "bevel": 0.03
+    },
+    {
+     "kind": "box",
+     "size": [
+      2.4,
+      5.2,
+      0.08
+     ],
+     "pos": [
+      1.3,
+      -4.5,
+      0.05
+     ],
+     "color": "#7d6248",
+     "texture": "sand",
+     "tile": 2,
+     "bevel": 0.03
+    },
+    {
+     "kind": "box",
+     "size": [
+      2.4,
+      5,
+      0.08
+     ],
+     "pos": [
+      -3.8,
+      0.5,
+      0.05
+     ],
+     "color": "#7d6248",
+     "texture": "sand",
+     "tile": 2,
+     "bevel": 0.03
+    },
+    {
+     "kind": "box",
+     "size": [
+      2.4,
+      5,
+      0.08
+     ],
+     "pos": [
+      3.8,
+      0.5,
+      0.05
+     ],
+     "color": "#7d6248",
+     "texture": "sand",
+     "tile": 2,
+     "bevel": 0.03
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      1.6,
+      0.08
+     ],
+     "pos": [
+      0,
+      4.7,
+      0.05
+     ],
+     "color": "#7d6248"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.95,
+      1,
+      0.06
+     ],
+     "pos": [
+      -2.6,
+      -8.2,
+      0.12
+     ],
+     "color": "#f4f2ee",
+     "rot": [
+      0,
+      0,
+      25
+     ]
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.95,
+      1,
+      0.06
+     ],
+     "pos": [
+      -0.2,
+      -8.8,
+      0.12
+     ],
+     "color": "#e8582a",
+     "rot": [
+      0,
+      0,
+      -30
+     ]
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.95,
+      1,
+      0.06
+     ],
+     "pos": [
+      2,
+      -8,
+      0.12
+     ],
+     "color": "#f2c230",
+     "rot": [
+      0,
+      0,
+      50
+     ]
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.1,
+      1.7
+     ],
+     "pos": [
+      -5.6,
+      -8.6,
+      0.12
+     ],
+     "color": "#6a4a32",
+     "rot": [
+      0,
+      86,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "id": "behind",
+   "says": "Then something",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "night",
+   "actors": [
+    {
+     "who": "kid",
+     "at": [
+      -4.6,
+      1.2
+     ],
+     "turn": 86,
+     "face": "scared",
+     "blink": false
+    },
+    {
+     "who": "giant",
+     "at": [
+      -24,
+      1.2
+     ],
+     "size": 1.35,
+     "turn": 90,
+     "breathe": 0.03,
+     "face": "evil",
+     "blink": false
+    }
+   ],
+   "props": [
+    {
+     "kind": "light",
+     "pos": [
+      -14,
+      -4,
+      14
+     ],
+     "color": "#9fb8ff",
+     "power": 1700,
+     "reach": 28
+    },
+    {
+     "kind": "light",
+     "pos": [
+      -1.8,
+      -0.8,
+      2.8
+     ],
+     "color": "#ffc890",
+     "power": 45,
+     "reach": 7
+    }
+   ],
+   "camera": {
+    "fov": 54,
+    "keys": [
+     {
+      "from": [
+       -2.7,
+       1.5,
+       1.05
+      ],
+      "look": [
+       -4.6,
+       1.2,
+       1.0
+      ],
+      "u": 0
+     },
+     {
+      "from": [
+       -2.5,
+       1.5,
+       1.05
+      ],
+      "look": [
+       -4.6,
+       1.2,
+       1.02
+      ],
+      "on": "my"
+     },
+     {
+      "from": [
+       5,
+       1.8,
+       0.9
+      ],
+      "look": [
+       -13,
+       1.2,
+       7.2
+      ],
+      "on": "breathed"
+     },
+     {
+      "from": [
+       5.3,
+       1.8,
+       0.8
+      ],
+      "look": [
+       -13,
+       1.2,
+       7.6
+      ],
+      "u": 1
+     }
+    ]
+   },
+   "shake": {
+    "on": "breathed",
+    "amount": 0.1
+   }
+  },
+  {
+   "id": "turned",
+   "says": "I turned around",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "night",
+   "actors": [
+    {
+     "who": "kid",
+     "at": [
+      -4.6,
+      1.2
+     ],
+     "turn": 86,
+     "face": "scared",
+     "turns": [
+      {
+       "turn": 270,
+       "on": "turned"
+      }
+     ],
+     "blink": false
+    },
+    {
+     "who": "giant",
+     "at": [
+      -24,
+      1.2
+     ],
+     "size": 1.35,
+     "turn": 90,
+     "breathe": 0.03,
+     "face": "evil",
+     "blink": false
+    }
+   ],
+   "props": [
+    {
+     "kind": "light",
+     "pos": [
+      -14,
+      -4,
+      14
+     ],
+     "color": "#9fb8ff",
+     "power": 1700,
+     "reach": 28
+    },
+    {
+     "kind": "light",
+     "pos": [
+      -1.8,
+      -0.8,
+      2.8
+     ],
+     "color": "#ffc890",
+     "power": 45,
+     "reach": 7
+    }
+   ],
+   "camera": {
+    "from": [
+     -0.4,
+     0.6,
+     1.2
+    ],
+    "look": [
+     -4.6,
+     1.25,
+     1.5
+    ],
+    "to": [
+     -0.2,
+     0.5,
+     1.0
+    ],
+    "look_to": [
+     -6,
+     1.25,
+     2.6
+    ],
+    "fov": 56
+   }
+  },
+  {
+   "id": "tall",
+   "says": "And there he",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "night",
+   "actors": [
+    {
+     "who": "giant",
+     "at": [
+      -24,
+      1.2
+     ],
+     "size": 1.35,
+     "turn": 90,
+     "breathe": 0.03,
+     "face": "evil",
+     "blink": false,
+     "look": [
+      0,
+      10
+     ]
+    },
+    {
+     "who": "kid",
+     "at": [
+      -4.8,
+      -0.9
+     ],
+     "turn": 280,
+     "face": "shock"
+    }
+   ],
+   "props": [
+    {
+     "kind": "light",
+     "pos": [
+      -14,
+      -4,
+      14
+     ],
+     "color": "#9fb8ff",
+     "power": 1700,
+     "reach": 28
+    },
+    {
+     "kind": "box",
+     "size": [
+      4.6,
+      4.6,
+      11
+     ],
+     "pos": [
+      -19,
+      13,
+      5.5
+     ],
+     "color": "#d8cdbc",
+     "texture": "stone",
+     "tile": 2.4
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      3.5,
+      3.6,
+      0.05
+     ],
+     "pos": [
+      -19,
+      13,
+      12.8
+     ],
+     "color": "#4d6274"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.18,
+      0.18,
+      1.3
+     ],
+     "pos": [
+      -19,
+      13,
+      15.1
+     ],
+     "color": "#e0b040"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.8,
+      0.18,
+      0.18
+     ],
+     "pos": [
+      -19,
+      13,
+      15.2
+     ],
+     "color": "#e0b040"
+    },
+    {
+     "kind": "box",
+     "size": [
+      1.3,
+      0.2,
+      2
+     ],
+     "pos": [
+      -19,
+      10.65,
+      8.4
+     ],
+     "color": "#ffd98a",
+     "glow": 1.5
+    },
+    {
+     "kind": "light",
+     "pos": [
+      -1.8,
+      -0.8,
+      2.8
+     ],
+     "color": "#ffc890",
+     "power": 45,
+     "reach": 7
+    }
+   ],
+   "camera": {
+    "from": [
+     5.5,
+     -3.5,
+     0.7
+    ],
+    "look": [
+     -15,
+     5.2,
+     6.4
+    ],
+    "to": [
+     4.6,
+     -3,
+     0.7
+    ],
+    "look_to": [
+     -15,
+     5.4,
+     7.8
+    ],
+    "fov": 66
+   }
+  },
+  {
+   "id": "looking",
+   "says": "looking right at",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "night",
+   "actors": [
+    {
+     "who": "giant",
+     "at": [
+      -24,
+      1.2
+     ],
+     "size": 1.35,
+     "turn": 90,
+     "breathe": 0.03,
+     "face": "evil",
+     "blink": false
+    }
+   ],
+   "props": [
+    {
+     "kind": "light",
+     "pos": [
+      -14,
+      -4,
+      14
+     ],
+     "color": "#9fb8ff",
+     "power": 1700,
+     "reach": 28
+    }
+   ],
+   "camera": {
+    "from": [
+     -11.5,
+     -1.2,
+     15.2
+    ],
+    "look": [
+     -24,
+     1.2,
+     15.8
+    ],
+    "to": [
+     -14,
+     -0.6,
+     15.4
+    ],
+    "look_to": [
+     -24,
+     1.2,
+     15.8
+    ],
+    "fov": 50
+   }
+  },
+  {
+   "id": "please",
+   "says": "I said please",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "night",
+   "actors": [
+    {
+     "who": "kid",
+     "at": [
+      -4.6,
+      1.2
+     ],
+     "turn": 296,
+     "face": "scared",
+     "talks": true,
+     "poses": [
+      {
+       "pose": "stand"
+      },
+      {
+       "pose": "hands_up",
+       "on": "please"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "light",
+     "pos": [
+      -6.6,
+      0.2,
+      2.6
+     ],
+     "color": "#c8d6ff",
+     "power": 55,
+     "reach": 7
+    }
+   ],
+   "camera": {
+    "from": [
+     -7.6,
+     -0.3,
+     2.5
+    ],
+    "look": [
+     -4.6,
+     1.2,
+     1.3
+    ],
+    "to": [
+     -7,
+     0,
+     2.2
+    ],
+    "look_to": [
+     -4.6,
+     1.2,
+     1.3
+    ],
+    "fov": 50
+   }
+  },
+  {
+   "id": "eatyou",
+   "says": "He said eat",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "night",
+   "actors": [
+    {
+     "who": "giant",
+     "at": [
+      -24,
+      1.2
+     ],
+     "size": 1.35,
+     "turn": 90,
+     "breathe": 0.03,
+     "face": "shock",
+     "talks": "eat you"
+    }
+   ],
+   "props": [
+    {
+     "kind": "light",
+     "pos": [
+      -14,
+      -4,
+      14
+     ],
+     "color": "#9fb8ff",
+     "power": 1700,
+     "reach": 28
+    }
+   ],
+   "camera": {
+    "from": [
+     -13,
+     3,
+     14.6
+    ],
+    "look": [
+     -24,
+     1.2,
+     15.6
+    ],
+    "to": [
+     -14,
+     2.8,
+     14.8
+    ],
+    "look_to": [
+     -24,
+     1.2,
+     15.6
+    ],
+    "fov": 50
+   }
+  },
+  {
+   "id": "pretend",
+   "says": "I've been pretending",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "night",
+   "actors": [
+    {
+     "who": "giant",
+     "at": [
+      -24,
+      1.2
+     ],
+     "size": 1.35,
+     "turn": 90,
+     "breathe": 0.03,
+     "face": "worried",
+     "talks": true,
+     "poses": [
+      {
+       "pose": "stand"
+      },
+      {
+       "pose": "shrug",
+       "on": "asleep"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "light",
+     "pos": [
+      -14,
+      -4,
+      14
+     ],
+     "color": "#9fb8ff",
+     "power": 1700,
+     "reach": 28
+    }
+   ],
+   "camera": {
+    "from": [
+     -4,
+     -7,
+     12.5
+    ],
+    "look": [
+     -24,
+     1.2,
+     13
+    ],
+    "to": [
+     -6,
+     -6,
+     12.6
+    ],
+    "look_to": [
+     -24,
+     1.2,
+     13
+    ],
+    "fov": 54
+   }
+  },
+  {
+   "id": "why",
+   "says": "I said why",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "night",
+   "actors": [
+    {
+     "who": "kid",
+     "at": [
+      -4.6,
+      1.2
+     ],
+     "turn": 262,
+     "face": "worried",
+     "look": [
+      0,
+      -10
+     ],
+     "blink": false,
+     "talks": true
+    }
+   ],
+   "props": [
+    {
+     "kind": "light",
+     "pos": [
+      -6.6,
+      0.2,
+      2.6
+     ],
+     "color": "#c8d6ff",
+     "power": 55,
+     "reach": 7
+    }
+   ],
+   "camera": {
+    "from": [
+     -7,
+     0.6,
+     1.5
+    ],
+    "look": [
+     -4.6,
+     1.2,
+     1.35
+    ],
+    "to": [
+     -6.5,
+     0.7,
+     1.45
+    ],
+    "look_to": [
+     -4.6,
+     1.2,
+     1.35
+    ],
+    "fov": 50
+   }
+  },
+  {
+   "id": "whisper",
+   "caption_y": 0.77,
+   "says": "He whispered",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "night",
+   "actors": [
+    {
+     "who": "giant",
+     "at": [
+      -24,
+      1.2
+     ],
+     "size": 1.35,
+     "turn": 90,
+     "breathe": 0.03,
+     "face": "sad",
+     "talks": "because",
+     "look": [
+      0,
+      8
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "light",
+     "pos": [
+      -14,
+      -4,
+      14
+     ],
+     "color": "#9fb8ff",
+     "power": 1700,
+     "reach": 28
+    }
+   ],
+   "camera": {
+    "from": [
+     -13.5,
+     -0.4,
+     16.6
+    ],
+    "look": [
+     -24,
+     1.2,
+     15.6
+    ],
+    "to": [
+     -16,
+     0.2,
+     16.2
+    ],
+    "look_to": [
+     -24,
+     1.2,
+     15.6
+    ],
+    "fov": 50
+   }
+  },
+  {
+   "id": "scream",
+   "says": "you all scream",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "day",
+   "actors": [
+    {
+     "who": "mum",
+     "at": [
+      -2.6,
+      -3
+     ],
+     "to": [
+      -3,
+      -15
+     ],
+     "face": "shock",
+     "pose": "hands_up"
+    },
+    {
+     "who": "baker",
+     "at": [
+      1.1,
+      -1
+     ],
+     "to": [
+      1.2,
+      -13.5
+     ],
+     "face": "scared",
+     "pose": "hands_up"
+    },
+    {
+     "who": "mayor",
+     "at": [
+      2.8,
+      -4
+     ],
+     "to": [
+      2.6,
+      -16
+     ],
+     "face": "scared",
+     "pose": "hands_up"
+    },
+    {
+     "who": "giant",
+     "at": [
+      0,
+      9
+     ],
+     "turn": 0,
+     "face": "sad",
+     "pose": "wave"
+    }
+   ],
+   "camera": {
+    "from": [
+     0.3,
+     -21,
+     2.2
+    ],
+    "look": [
+     0,
+     -4,
+     3.7
+    ],
+    "to": [
+     0.3,
+     -22,
+     2.2
+    ],
+    "look_to": [
+     0,
+     -4,
+     3.7
+    ],
+    "fov": 54
+   }
+  },
+  {
+   "id": "breakfast",
+   "says": "So I asked",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "day",
+   "actors": [
+    {
+     "who": "giant",
+     "at": [
+      0,
+      -3.6
+     ],
+     "size": 0.62,
+     "pose": "sit",
+     "turn": 0,
+     "face": "happy"
+    },
+    {
+     "who": "kid",
+     "at": [
+      -1.5,
+      -12.6
+     ],
+     "turn": 150,
+     "face": "happy",
+     "pose": "wave"
+    }
+   ],
+   "props": [
+    {
+     "kind": "box",
+     "size": [
+      7,
+      2.4,
+      0.2
+     ],
+     "pos": [
+      0,
+      -9.2,
+      1.5
+     ],
+     "color": "#9a6a40",
+     "texture": "wood",
+     "bevel": 0.04
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.25,
+      0.25,
+      1.4
+     ],
+     "pos": [
+      -3.2,
+      -10.1,
+      0.7
+     ],
+     "color": "#7a5030"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.25,
+      0.25,
+      1.4
+     ],
+     "pos": [
+      -3.2,
+      -8.3,
+      0.7
+     ],
+     "color": "#7a5030"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.25,
+      0.25,
+      1.4
+     ],
+     "pos": [
+      3.2,
+      -10.1,
+      0.7
+     ],
+     "color": "#7a5030"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.25,
+      0.25,
+      1.4
+     ],
+     "pos": [
+      3.2,
+      -8.3,
+      0.7
+     ],
+     "color": "#7a5030"
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -2.4499999999999997,
+      -9.239999999999998,
+      1.665
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -2.4,
+      -9.16,
+      1.795
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -2.35,
+      -9.2,
+      1.925
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -2.4499999999999997,
+      -9.239999999999998,
+      2.055
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -2.4,
+      -9.16,
+      2.185
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -2.35,
+      -9.2,
+      2.315
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.24,
+      0.24,
+      0.1
+     ],
+     "pos": [
+      -2.4,
+      -9.2,
+      2.43
+     ],
+     "color": "#ffe98a",
+     "bevel": 0.03
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      2.1500000000000004,
+      -9.239999999999998,
+      1.665
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      2.2,
+      -9.16,
+      1.795
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      2.25,
+      -9.2,
+      1.925
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      2.1500000000000004,
+      -9.239999999999998,
+      2.055
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      2.2,
+      -9.16,
+      2.185
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      2.25,
+      -9.2,
+      2.315
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      2.1500000000000004,
+      -9.239999999999998,
+      2.4450000000000003
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.24,
+      0.24,
+      0.1
+     ],
+     "pos": [
+      2.2,
+      -9.2,
+      2.56
+     ],
+     "color": "#ffe98a",
+     "bevel": 0.03
+    }
+   ],
+   "camera": {
+    "from": [
+     -1.6,
+     -21.5,
+     3
+    ],
+    "look": [
+     0,
+     -6,
+     2.7
+    ],
+    "to": [
+     -1.2,
+     -19.6,
+     2.8
+    ],
+    "look_to": [
+     0,
+     -6,
+     2.7
+    ],
+    "fov": 50
+   }
+  },
+  {
+   "id": "pancakes",
+   "says": "He ate four",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "day",
+   "actors": [
+    {
+     "who": "giant",
+     "at": [
+      0,
+      -3.6
+     ],
+     "size": 0.62,
+     "pose": "sit",
+     "turn": 0,
+     "face": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "kind": "box",
+     "size": [
+      7,
+      2.4,
+      0.2
+     ],
+     "pos": [
+      0,
+      -9.2,
+      1.5
+     ],
+     "color": "#9a6a40",
+     "texture": "wood",
+     "bevel": 0.04
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.25,
+      0.25,
+      1.4
+     ],
+     "pos": [
+      -3.2,
+      -10.1,
+      0.7
+     ],
+     "color": "#7a5030"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.25,
+      0.25,
+      1.4
+     ],
+     "pos": [
+      -3.2,
+      -8.3,
+      0.7
+     ],
+     "color": "#7a5030"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.25,
+      0.25,
+      1.4
+     ],
+     "pos": [
+      3.2,
+      -10.1,
+      0.7
+     ],
+     "color": "#7a5030"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.25,
+      0.25,
+      1.4
+     ],
+     "pos": [
+      3.2,
+      -8.3,
+      0.7
+     ],
+     "color": "#7a5030"
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -2.9499999999999997,
+      -9.239999999999998,
+      1.665
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -2.9,
+      -9.16,
+      1.795
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -2.85,
+      -9.2,
+      1.925
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -2.9499999999999997,
+      -9.239999999999998,
+      2.055
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -2.9,
+      -9.16,
+      2.185
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -2.85,
+      -9.2,
+      2.315
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -2.9499999999999997,
+      -9.239999999999998,
+      2.4450000000000003
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -2.9,
+      -9.16,
+      2.575
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -2.85,
+      -9.2,
+      2.705
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -2.9499999999999997,
+      -9.239999999999998,
+      2.835
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -2.9,
+      -9.16,
+      2.965
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -2.85,
+      -9.2,
+      3.095
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -2.9499999999999997,
+      -9.239999999999998,
+      3.225
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.24,
+      0.24,
+      0.1
+     ],
+     "pos": [
+      -2.9,
+      -9.2,
+      3.34
+     ],
+     "color": "#ffe98a",
+     "bevel": 0.03
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -1.6500000000000001,
+      -9.239999999999998,
+      1.665
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -1.6,
+      -9.16,
+      1.795
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -1.55,
+      -9.2,
+      1.925
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -1.6500000000000001,
+      -9.239999999999998,
+      2.055
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -1.6,
+      -9.16,
+      2.185
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -1.55,
+      -9.2,
+      2.315
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -1.6500000000000001,
+      -9.239999999999998,
+      2.4450000000000003
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -1.6,
+      -9.16,
+      2.575
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -1.55,
+      -9.2,
+      2.705
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -1.6500000000000001,
+      -9.239999999999998,
+      2.835
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -1.6,
+      -9.16,
+      2.965
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -1.55,
+      -9.2,
+      3.095
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -1.6500000000000001,
+      -9.239999999999998,
+      3.225
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -1.6,
+      -9.16,
+      3.355
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -1.55,
+      -9.2,
+      3.4850000000000003
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -1.6500000000000001,
+      -9.239999999999998,
+      3.615
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -1.6,
+      -9.16,
+      3.745
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -1.55,
+      -9.2,
+      3.875
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -1.6500000000000001,
+      -9.239999999999998,
+      4.005
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.24,
+      0.24,
+      0.1
+     ],
+     "pos": [
+      -1.6,
+      -9.2,
+      4.12
+     ],
+     "color": "#ffe98a",
+     "bevel": 0.03
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -0.05,
+      -9.239999999999998,
+      1.665
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      0.0,
+      -9.16,
+      1.795
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      0.05,
+      -9.2,
+      1.925
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -0.05,
+      -9.239999999999998,
+      2.055
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      0.0,
+      -9.16,
+      2.185
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      0.05,
+      -9.2,
+      2.315
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      -0.05,
+      -9.239999999999998,
+      2.4450000000000003
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      0.0,
+      -9.16,
+      2.575
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      0.05,
+      -9.2,
+      2.705
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.24,
+      0.24,
+      0.1
+     ],
+     "pos": [
+      0,
+      -9.2,
+      2.8200000000000003
+     ],
+     "color": "#ffe98a",
+     "bevel": 0.03
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      1.55,
+      -9.239999999999998,
+      1.665
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      1.6,
+      -9.16,
+      1.795
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      1.6500000000000001,
+      -9.2,
+      1.925
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      1.55,
+      -9.239999999999998,
+      2.055
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      1.6,
+      -9.16,
+      2.185
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      1.6500000000000001,
+      -9.2,
+      2.315
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      1.55,
+      -9.239999999999998,
+      2.4450000000000003
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      1.6,
+      -9.16,
+      2.575
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      1.6500000000000001,
+      -9.2,
+      2.705
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      1.55,
+      -9.239999999999998,
+      2.835
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      1.6,
+      -9.16,
+      2.965
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      1.6500000000000001,
+      -9.2,
+      3.095
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      1.55,
+      -9.239999999999998,
+      3.225
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      1.6,
+      -9.16,
+      3.355
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      1.6500000000000001,
+      -9.2,
+      3.4850000000000003
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      1.55,
+      -9.239999999999998,
+      3.615
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      1.6,
+      -9.16,
+      3.745
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      1.6500000000000001,
+      -9.2,
+      3.875
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      1.55,
+      -9.239999999999998,
+      4.005
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      1.6,
+      -9.16,
+      4.135
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      1.6500000000000001,
+      -9.2,
+      4.265000000000001
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      1.55,
+      -9.239999999999998,
+      4.395
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.24,
+      0.24,
+      0.1
+     ],
+     "pos": [
+      1.6,
+      -9.2,
+      4.510000000000001
+     ],
+     "color": "#ffe98a",
+     "bevel": 0.03
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      2.85,
+      -9.239999999999998,
+      1.665
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      2.9,
+      -9.16,
+      1.795
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      2.9499999999999997,
+      -9.2,
+      1.925
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      2.85,
+      -9.239999999999998,
+      2.055
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      2.9,
+      -9.16,
+      2.185
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      2.9499999999999997,
+      -9.2,
+      2.315
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      2.85,
+      -9.239999999999998,
+      2.4450000000000003
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      2.9,
+      -9.16,
+      2.575
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      2.9499999999999997,
+      -9.2,
+      2.705
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      2.85,
+      -9.239999999999998,
+      2.835
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      2.9,
+      -9.16,
+      2.965
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      2.9499999999999997,
+      -9.2,
+      3.095
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      2.85,
+      -9.239999999999998,
+      3.225
+     ],
+     "color": "#d99a4a",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      2.9,
+      -9.16,
+      3.355
+     ],
+     "color": "#e0a858",
+     "bevel": 0.05
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.13
+     ],
+     "pos": [
+      2.9499999999999997,
+      -9.2,
+      3.4850000000000003
+     ],
+     "color": "#c98a3c",
+     "bevel": 0.05
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.24,
+      0.24,
+      0.1
+     ],
+     "pos": [
+      2.9,
+      -9.2,
+      3.6000000000000005
+     ],
+     "color": "#ffe98a",
+     "bevel": 0.03
+    }
+   ],
+   "camera": {
+    "from": [
+     1.6,
+     -16.5,
+     3
+    ],
+    "look": [
+     0,
+     -6,
+     3.6
+    ],
+    "to": [
+     0.8,
+     -14.6,
+     3.1
+    ],
+    "look_to": [
+     0,
+     -6,
+     3.6
+    ],
+    "fov": 50
+   }
+  },
+  {
+   "id": "crumbs",
+   "says": "pancakes and",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "day",
+   "actors": [
+    {
+     "who": "giant",
+     "at": [
+      0,
+      -3.6
+     ],
+     "size": 0.62,
+     "pose": "sit",
+     "turn": 0,
+     "face": "smug",
+     "blink": false
+    }
+   ],
+   "props": [
+    {
+     "kind": "box",
+     "size": [
+      7,
+      2.4,
+      0.2
+     ],
+     "pos": [
+      0,
+      -9.2,
+      1.5
+     ],
+     "color": "#9a6a40",
+     "texture": "wood",
+     "bevel": 0.04
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.25,
+      0.25,
+      1.4
+     ],
+     "pos": [
+      -3.2,
+      -10.1,
+      0.7
+     ],
+     "color": "#7a5030"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.25,
+      0.25,
+      1.4
+     ],
+     "pos": [
+      -3.2,
+      -8.3,
+      0.7
+     ],
+     "color": "#7a5030"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.25,
+      0.25,
+      1.4
+     ],
+     "pos": [
+      3.2,
+      -10.1,
+      0.7
+     ],
+     "color": "#7a5030"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.25,
+      0.25,
+      1.4
+     ],
+     "pos": [
+      3.2,
+      -8.3,
+      0.7
+     ],
+     "color": "#7a5030"
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.05
+     ],
+     "pos": [
+      -2.9,
+      -9.2,
+      1.63
+     ],
+     "color": "#f4f2ee"
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.05
+     ],
+     "pos": [
+      -1.6,
+      -9.2,
+      1.63
+     ],
+     "color": "#f4f2ee"
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.05
+     ],
+     "pos": [
+      0,
+      -9.2,
+      1.63
+     ],
+     "color": "#f4f2ee"
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.05
+     ],
+     "pos": [
+      1.6,
+      -9.2,
+      1.63
+     ],
+     "color": "#f4f2ee"
+    },
+    {
+     "kind": "cyl",
+     "size": [
+      0.62,
+      0.05
+     ],
+     "pos": [
+      2.9,
+      -9.2,
+      1.63
+     ],
+     "color": "#f4f2ee"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.09,
+      0.09,
+      0.06
+     ],
+     "pos": [
+      -2.7,
+      -9.4,
+      1.68
+     ],
+     "color": "#c98a3c"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.09,
+      0.09,
+      0.06
+     ],
+     "pos": [
+      -1.8,
+      -9,
+      1.68
+     ],
+     "color": "#c98a3c"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.09,
+      0.09,
+      0.06
+     ],
+     "pos": [
+      -1.3,
+      -9.3,
+      1.68
+     ],
+     "color": "#c98a3c"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.09,
+      0.09,
+      0.06
+     ],
+     "pos": [
+      0.2,
+      -9.3,
+      1.68
+     ],
+     "color": "#c98a3c"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.09,
+      0.09,
+      0.06
+     ],
+     "pos": [
+      1.5,
+      -9.1,
+      1.68
+     ],
+     "color": "#c98a3c"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.09,
+      0.09,
+      0.06
+     ],
+     "pos": [
+      2.7,
+      -9.4,
+      1.68
+     ],
+     "color": "#c98a3c"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.09,
+      0.09,
+      0.06
+     ],
+     "pos": [
+      3.1,
+      -9.1,
+      1.68
+     ],
+     "color": "#c98a3c"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.09,
+      0.09,
+      0.06
+     ],
+     "pos": [
+      0.9,
+      -9.9,
+      1.68
+     ],
+     "color": "#c98a3c"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.09,
+      0.09,
+      0.06
+     ],
+     "pos": [
+      -0.9,
+      -9.8,
+      1.68
+     ],
+     "color": "#c98a3c"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.24,
+      0.24,
+      0.1
+     ],
+     "pos": [
+      0,
+      -9.2,
+      1.7
+     ],
+     "color": "#ffe98a",
+     "bevel": 0.03
+    }
+   ],
+   "camera": {
+    "from": [
+     0.8,
+     -14.6,
+     3.1
+    ],
+    "look": [
+     0,
+     -6,
+     3.4
+    ],
+    "to": [
+     0.8,
+     -14.6,
+     3.1
+    ],
+    "look_to": [
+     0,
+     -6,
+     3.4
+    ],
+    "fov": 50
+   }
+  },
+  {
+   "id": "school",
+   "says": "And now he",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "day",
+   "actors": [
+    {
+     "who": "giant",
+     "at": [
+      1.6,
+      12
+     ],
+     "to": [
+      1.3,
+      1
+     ],
+     "face": "happy",
+     "go": "walk"
+    },
+    {
+     "who": "kid",
+     "at": [
+      -2.6,
+      -1
+     ],
+     "to": [
+      -2.7,
+      -6
+     ],
+     "face": "happy",
+     "go": "walk"
+    },
+    {
+     "who": "girl",
+     "at": [
+      -1.4,
+      0.6
+     ],
+     "to": [
+      -1.5,
+      -4.4
+     ],
+     "face": "laugh",
+     "go": "walk"
+    },
+    {
+     "who": "boy",
+     "at": [
+      -3.6,
+      1.6
+     ],
+     "to": [
+      -3.8,
+      -3.4
+     ],
+     "face": "smile",
+     "go": "walk"
+    }
+   ],
+   "camera": {
+    "from": [
+     -1.2,
+     -14,
+     1.3
+    ],
+    "look": [
+     -0.2,
+     0,
+     4.2
+    ],
+    "to": [
+     -1.2,
+     -17,
+     1.3
+    ],
+    "look_to": [
+     -0.2,
+     0,
+     4.2
+    ],
+    "fov": 58
+   }
+  },
+  {
+   "id": "past",
+   "says": "But when the",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "day",
+   "actors": [
+    {
+     "who": "mayor",
+     "at": [
+      -1.5,
+      -8
+     ],
+     "to": [
+      -1.5,
+      -12
+     ],
+     "face": "suspicious",
+     "go": "walk"
+    },
+    {
+     "who": "giant",
+     "at": [
+      1.4,
+      10
+     ],
+     "turn": 0,
+     "face": "shock",
+     "pose": "scared",
+     "blink": false
+    }
+   ],
+   "camera": {
+    "from": [
+     -0.7,
+     -19.5,
+     1.5
+    ],
+    "look": [
+     -0.2,
+     0,
+     4.3
+    ],
+    "to": [
+     -0.7,
+     -19,
+     1.5
+    ],
+    "look_to": [
+     -0.2,
+     0,
+     4.3
+    ],
+    "fov": 60
+   }
+  },
+  {
+   "id": "snores",
+   "says": "he lies back",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "day",
+   "actors": [
+    {
+     "who": "giant",
+     "at": [
+      0,
+      -7
+     ],
+     "pose": "lie",
+     "face": "sleep",
+     "breathe": 0.1,
+     "faces": [
+      {
+       "face": "shock"
+      },
+      {
+       "face": "sleep",
+       "on": "back down"
+      },
+      {
+       "face": "smug",
+       "on": 2.0
+      }
+     ],
+     "blink": false
+    }
+   ],
+   "camera": {
+    "from": [
+     -3.4,
+     -0.2,
+     7.2
+    ],
+    "look": [
+     0,
+     5,
+     2.2
+    ],
+    "to": [
+     -2.4,
+     1,
+     5.9
+    ],
+    "look_to": [
+     0,
+     5,
+     2.2
+    ],
+    "fov": 50
+   },
+   "sounds": [
+    {
+     "name": "snore",
+     "on": "snores",
+     "gain": -11
+    }
+   ]
+  },
+  {
+   "id": "newrule",
+   "says": "So there's one",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "day",
+   "actors": [
+    {
+     "who": "kid",
+     "at": [
+      -6.2,
+      0.2
+     ],
+     "turn": 15,
+     "face": "smile",
+     "talks": true,
+     "poses": [
+      {
+       "pose": "hips"
+      },
+      {
+       "pose": "point_up",
+       "on": "new rule"
+      }
+     ]
+    },
+    {
+     "who": "giant",
+     "at": [
+      0,
+      -7
+     ],
+     "pose": "lie",
+     "face": "sleep",
+     "breathe": 0.05
+    }
+   ],
+   "camera": {
+    "from": [
+     -7.6,
+     -3.6,
+     1.9
+    ],
+    "look": [
+     -5,
+     2.6,
+     1.6
+    ],
+    "to": [
+     -7.2,
+     -2.8,
+     1.8
+    ],
+    "look_to": [
+     -5,
+     2.6,
+     1.6
+    ],
+    "fov": 50
+   }
+  },
+  {
+   "id": "secret",
+   "says": "Never tell the",
+   "set": {
+    "name": "street",
+    "width": 12.5,
+    "low": 2
+   },
+   "mood": "day",
+   "actors": [
+    {
+     "who": "kid",
+     "at": [
+      -6.2,
+      0.2
+     ],
+     "turn": -20,
+     "face": "smug",
+     "talks": true
+    },
+    {
+     "who": "giant",
+     "at": [
+      0,
+      -7
+     ],
+     "pose": "lie",
+     "face": "smug",
+     "breathe": 0.05,
+     "blink": false
+    }
+   ],
+   "camera": {
+    "on": "kid",
+    "shot": "close",
+    "side": 0,
+    "move": "push",
+    "fov": 50
+   }
+  }
+ ]
+}

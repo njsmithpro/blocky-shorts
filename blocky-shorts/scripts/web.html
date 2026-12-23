@@ -1,0 +1,46 @@
+<!doctype html><meta charset=utf8><style>body{margin:0;background:#000}</style>
+<script type="importmap">{"imports":{"three":"/m/three/build/three.module.js","three/addons/":"/m/three/examples/jsm/"}}</script>
+<script type="module">
+import * as T from "three";
+import {RoundedBoxGeometry} from "three/addons/geometries/RoundedBoxGeometry.js";
+import {EffectComposer} from "three/addons/postprocessing/EffectComposer.js"; import {RenderPass} from "three/addons/postprocessing/RenderPass.js";
+import {UnrealBloomPass} from "three/addons/postprocessing/UnrealBloomPass.js"; import {OutputPass} from "three/addons/postprocessing/OutputPass.js"; import {GTAOPass} from "three/addons/postprocessing/GTAOPass.js";
+const Q=new URLSearchParams(location.search), D=await (await fetch("/p/build/scene.json")).json(), k=+(Q.get("scale")||1), W=Math.round(D.w*k/2)*2, H=Math.round(D.h*k/2)*2, rad=T.MathUtils.degToRad;
+const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true}); R.setSize(W,H); document.body.append(R.domElement); R.shadowMap.enabled=true; R.shadowMap.type=T.PCFSoftShadowMap; R.toneMapping=T.ACESFilmicToneMapping;
+const MOOD={day:{top:"#3d8fe0",low:"#cfeaff",sun:"#fff0d8",si:3.3,hs:"#cfe4ff",hg:"#a89a80",hi:1.5,from:[-.55,-.65,.9],fog:.0022,ex:.95,bloom:.06},
+ sunset:{top:"#6a5aa8",low:"#ffb27a",sun:"#ffb070",si:4.2,hs:"#e8c0d4",hg:"#9a7060",hi:2,from:[-.75,-.55,.38],fog:.004,ex:1,bloom:.2},
+ night:{top:"#070d26",low:"#28407a",sun:"#a9c2ff",si:1.7,hs:"#5674c4",hg:"#161c34",hi:1.0,from:[.5,-.6,.8],fog:.006,ex:1.15,bloom:.35},
+ storm:{top:"#30384a",low:"#7d8a9c",sun:"#cfd9ea",si:1.2,hs:"#8d9bb2",hg:"#3a3c44",hi:1.3,from:[.2,-.4,1],fog:.014,ex:1,bloom:.12}};
+const tl=new T.TextureLoader(), TX={}; const names=new Set(); for(const g of[...D.sets,...D.shots]) for(const n of g.nodes) if(n.tex) names.add(n.tex);
+await Promise.all([...names].map(async n=>{const t=await tl.loadAsync("/p/build/tex/"+n); t.colorSpace=T.SRGBColorSpace; t.anisotropy=8; if(!n.startsWith("face_")) t.wrapS=t.wrapT=T.RepeatWrapping; TX[n]=t;}));
+const mats={}; const mat=n=>{const key=[n.color,n.tex,n.glow,n.rough,n.kind=="face"].join(); return mats[key]??=n.kind=="face"?new T.MeshStandardMaterial({map:TX[n.tex],transparent:true,roughness:.6,polygonOffset:true,polygonOffsetFactor:-2})
+  :new T.MeshStandardMaterial({color:n.tex?"#fff":n.color,map:n.tex?TX[n.tex]:null,bumpMap:n.tex?TX[n.tex]:null,bumpScale:1.5,roughness:n.rough??.75,emissive:n.glow?n.color:"#000",emissiveIntensity:n.glow||0,side:n.kind=="prism"?T.DoubleSide:T.FrontSide});};
+const boxUV=(g,t)=>{g=g.index?g.toNonIndexed():g; const p=g.attributes.position,uv=new Float32Array(p.count*2),a=new T.Vector3,b=new T.Vector3,c=new T.Vector3; for(let i=0;i<p.count;i+=3){a.fromBufferAttribute(p,i);b.fromBufferAttribute(p,i+1);c.fromBufferAttribute(p,i+2);const n=b.clone().sub(a).cross(c.clone().sub(a)),x=Math.abs(n.x),y=Math.abs(n.y),z=Math.abs(n.z);[a,b,c].forEach((v,j)=>{const [u,w]=z>=x&&z>=y?[v.x,v.y]:x>=y?[v.y,v.z]:[v.x,v.z];uv[(i+j)*2]=u/t;uv[(i+j)*2+1]=w/t;});} g.setAttribute("uv",new T.BufferAttribute(uv,2)); return g;};
+const zup=g=>g.rotateX(Math.PI/2);
+const geo=n=>{const s=n.size; let g; switch(n.kind){
+ case"box":g=n.bevel?new RoundedBoxGeometry(s[0],s[1],s[2],2,Math.min(n.bevel,Math.min(...s)*.45)):new T.BoxGeometry(...s);break;
+ case"cyl":g=zup(new T.CylinderGeometry(s[2]??s[0],s[0],s[1],28));break; case"sphere":g=new T.SphereGeometry(s[0],22,16);break;
+ case"head":{const[r,h]=s,q=.17*h,pts=[[0,0]];for(let i=0;i<=5;i++){const a=i/5*Math.PI/2;pts.push([r-q+q*Math.sin(a),q-q*Math.cos(a)]);}for(let i=0;i<=5;i++){const a=i/5*Math.PI/2;pts.push([r-q+q*Math.cos(a),h-q+q*Math.sin(a)]);}pts.push([0,h]);g=zup(new T.LatheGeometry(pts.map(p=>new T.Vector2(...p)),40));break;}
+ case"face":{const[r,h]=s,o=1.13;g=new T.CylinderGeometry(r*1.012,r*1.012,h*.86,24,1,true,-o,2*o);g.translate(0,h*.5,0);g=zup(g);break;}   // starts facing three's +z = our -y
+ case"prism":{const[w,d,h]=s,x=w/2,y=d/2;const v=[[-x,-y,0],[x,-y,0],[x,0,h],[-x,0,h],[-x,y,0],[x,y,0]],f=[0,1,2,0,2,3,4,3,2,4,2,5,0,3,4,1,5,2,0,4,5,0,5,1];g=new T.BufferGeometry();g.setAttribute("position",new T.Float32BufferAttribute(f.flatMap(i=>v[i]),3));g.computeVertexNormals();break;}}
+ if(n.tex&&n.kind!="face"){g=boxUV(g,n.tile||1);if(n.kind=="prism"||n.kind=="box"&&!n.bevel)g.computeVertexNormals();} return g;};
+const rot=(o,r)=>o.rotation.set(rad(r[0]),rad(r[1]),rad(r[2]),"ZYX");
+const build=(list,into,map)=>{for(const n of list){let o; if(n.kind=="group")o=new T.Group();else if(n.kind=="light"){o=new T.PointLight(n.color,n.power*.13,n.reach*1.6,1.7);}else{o=new T.Mesh(geo(n),mat(n));o.castShadow=n.kind!="face"&&!n.glow;o.receiveShadow=true;}
+ o.position.set(...n.pos);if(n.rot)rot(o,n.rot);map[n.id]=o;(n.parent?map[n.parent]:into).add(o);}};
+const setG={}; let cur=null;
+const open=s=>{ if(cur?.s===s)return; if(cur){cur.world.remove(cur.set);cur.world.traverse(o=>{o.geometry?.dispose();if(o.shadow)o.shadow.map?.dispose();});cur.comp.dispose?.();}
+ const m=MOOD[s.mood],sc=new T.Scene,world=new T.Group;world.rotation.x=-Math.PI/2;sc.add(world);const map={};
+ const S=D.sets.find(x=>x.id==s.set);if(!setG[S.id]){const g=setG[S.id]=new T.Group;build(S.nodes,g,{});} world.add(setG[S.id]);build(s.nodes,world,map);
+ const sky=new T.Mesh(new T.SphereGeometry(700,32,20),new T.ShaderMaterial({side:T.BackSide,depthWrite:false,fog:false,uniforms:{a:{value:new T.Color(m.top)},b:{value:new T.Color(m.low)},n:{value:s.mood=="night"?1:0}},vertexShader:"varying vec3 p;void main(){p=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}",
+  fragmentShader:"uniform vec3 a,b;uniform float n;varying vec3 p;float h(vec2 q){return fract(sin(dot(q,vec2(127.1,311.7)))*43758.5);}float v(vec2 q){vec2 i=floor(q),f=fract(q);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}void main(){float t=clamp(p.y*1.5,0.,1.);vec3 c=mix(b,a,pow(t,.6));vec2 q=p.xz/(p.y+.12)*1.6;float w=v(q)*.55+v(q*2.1)*.28+v(q*4.3)*.17;float k=smoothstep(.52,.72,w)*smoothstep(.02,.25,p.y);c=mix(c,mix(vec3(1.),b*1.15,n),k*(n>.5?.18:.8));if(n>.5&&p.y>.05){vec2 g=vec2(atan(p.z,p.x)*60.,p.y*90.);float r=h(floor(g));c+=step(.988,r)*smoothstep(.45,.05,length(fract(g)-.5))*.8;}gl_FragColor=vec4(c,1.);}"}));sc.add(sky);
+ sc.fog=new T.FogExp2(m.low,s.indoor?0:m.fog); sc.add(new T.HemisphereLight(m.hs,m.hg,m.hi*(s.indoor?.75:1)));
+ const mid=s.cam.look[Math.floor(s.cam.look.length/2)],p0=s.cam.pos[Math.floor(s.cam.pos.length/2)],far=Math.hypot(...mid.map((v,i)=>v-p0[i])),E=s.indoor?6:Math.min(46,Math.max(9,far*.85));
+ const f=new T.Vector3(mid[0],mid[2],-mid[1]),sun=new T.DirectionalLight(m.sun,m.si*(s.indoor?.35:1));sun.position.copy(f).add(new T.Vector3(m.from[0],m.from[2],-m.from[1]).normalize().multiplyScalar(E*3));sun.target.position.copy(f);sun.castShadow=!s.indoor;sun.shadow.mapSize.set(4096,4096);Object.assign(sun.shadow.camera,{left:-E,right:E,top:E,bottom:-E,near:1,far:E*7});sun.shadow.bias=-.0004;sun.shadow.normalBias=E*.0022;sun.shadow.radius=3;sc.add(sun,sun.target);
+ const cam=new T.PerspectiveCamera(s.cam.fov,W/H,.08,1500),rt=new T.WebGLRenderTarget(W,H,{type:T.HalfFloatType,samples:4}),comp=new EffectComposer(R,rt);comp.addPass(new RenderPass(sc,cam));
+ const ao=new GTAOPass(sc,cam,W,H);ao.updateGtaoMaterial({radius:.6,scale:1.1,samples:12});ao.blendIntensity=.9;comp.addPass(ao);comp.addPass(new UnrealBloomPass(new T.Vector2(W,H),m.bloom,.6,.92));comp.addPass(new OutputPass);R.toneMappingExposure=m.ex;cur={s,sc,world,set:setG[S.id],map,cam,comp};};
+const three=(o,p)=>o.set(p[0],p[2],-p[1]);
+window.draw=async f=>{const s=D.shots.find(s=>f>=s.f0&&f<s.f1);open(s);const i=f-s.f0;for(const[id,a]of Object.entries(s.anim)){const o=cur.map[id];if(a.pos)o.position.set(...a.pos[i]);if(a.rot)rot(o,a.rot[i]);if(a.scale)o.scale.set(...a.scale[i]);if(a.vis)o.visible=!!a.vis[i];}
+ three(cur.cam.position,s.cam.pos[i]);const l=new T.Vector3;three(l,s.cam.look[i]);cur.cam.lookAt(l);cur.comp.render();
+ const b=await new Promise(r=>R.domElement.toBlob(r,"image/jpeg",.95));await fetch("/frame/"+f,{method:"POST",body:b});};
+window.total=D.total;window.mids=D.shots.map(s=>Math.round(s.f0+(s.f1-s.f0)*.75));window.ready=true;
+</script>
